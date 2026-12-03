@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg">
-  <symbol id="education" viewBox="0 0 24 24">
+  <symbol id="scholar" viewBox="0 0 24 24">
     <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m2 8 10-5 10 5-10 5zM6 10v7l6 3 6-3v-7M22 8v8"/></g>
+  </symbol>
+  <symbol id="education" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></g>
   </symbol>
   <symbol id="research" viewBox="0 0 24 24">
     <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v7L4 20h16l-6-10V3M8 14h8M10 17h4"/></g>

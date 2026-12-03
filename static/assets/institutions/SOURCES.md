@@ -18,3 +18,6 @@ Updated 2026-10-10:
 - `hkust-nlp.png`: official HKUST NLP GitHub organization avatar, https://github.com/hkust-nlp; https://avatars.githubusercontent.com/u/116073107?s=200&v=4 .
 
 - `tsinghua-collaboration.png`: user-supplied 清华大学协同交互.png from PPT素材汇总; used for the electronic engineering research entry at the user’s explicit request. Original image, no cropping or recoloring. Replaces the displayed department emblem.
+
+Updated 2026-12-04:
+- `hunyuan.png`: cropped 96×96 circular emblem from user-supplied `腾讯混元_名称版.png` in PPT素材汇总 (originally from https://hunyuan.tencent.com/).
