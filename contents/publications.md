@@ -1,5 +1,9 @@
 #### 2026
 
+- **Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies**<br>
+  Z. Zhou\*, Y. Yang\*, Y. Lin, J. Zhang, <strong class="author-self">J. Zhao</strong>, J. Zhong, J. Sun, B. Wang, B. Zuo, and B. Zhao.<br>
+  arXiv, 2026. <span class="publication-links"><a href="https://arxiv.org/abs/2611.32108">Paper</a></span>
+
 - **RMCW: A Deletion-Robust Watermark Based on Reed–Muller Codes for Language Models**<br>
   Y. Wang\*, B. Chen\*, Y. Wang, <strong class="author-self">J. Zhao</strong>, Y. Chen, and T. He.<br>
   arXiv, 2026. <span class="publication-links"><a href="https://arxiv.org/abs/2610.02817">Paper</a></span>
