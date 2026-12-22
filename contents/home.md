@@ -1,6 +1,4 @@
-I work on **large language models**, focusing on LLM reasoning and agentic systems. My recent projects involve reinforcement learning, test-time scaling, and scientific discovery.
-
-I'm a first-year Ph.D. student at [THU-IIIS](https://iiis.tsinghua.edu.cn/en/).
+I work on **large language models**, focusing on LLM reasoning and agentic systems. Currently, I'm a first-year Ph.D. student at [THU-IIIS](https://iiis.tsinghua.edu.cn/en/). My recent projects involve reinforcement learning, test-time scaling, and scientific discovery.
 
 <div class="profile-links">
 <a href="https://scholar.google.com/citations?user=p9zOne4AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="static/assets/icons.svg#scholar"></use></svg><span>Google Scholar</span></a>
